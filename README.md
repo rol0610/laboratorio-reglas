@@ -1,3 +1,4 @@
 # laboratorio-reglas
 
-edicion 2
+# Laboratorio de administración de GitHub
+aaaaa
