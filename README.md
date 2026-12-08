@@ -1,2 +1,3 @@
 # laboratorio-reglas
-reglas
+
+edicion 2
