@@ -1,4 +1,4 @@
 # laboratorio-reglas
 
-# Laboratorio de administración de GitHub
+# Laboratorio de GitHub: administración, permisos y ramas
 aaaaa
